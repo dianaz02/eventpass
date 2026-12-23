@@ -662,6 +662,15 @@ function App() {
       placeholder="Введите адрес билета или покупателя"
       value={ticketSearch}
       onChange={e => setTicketSearch(e.target.value)} />
+
+      <button
+        type="button"
+        className="ticket-search-clear"
+        disabled={!ticketSearch}
+        onClick={() => setTicketSearch('')}
+      >
+        Очистить поиск
+      </button>
     {organizerTickets.length > 0 &&
       filteredTickets.length === 0 && (
         <div className="empty">Билеты не найдены</div>
